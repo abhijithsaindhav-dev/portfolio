@@ -100,6 +100,22 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .eps a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--mute)}
 .eps a:hover,.eps a:focus-visible{color:var(--ink);border-color:var(--ink)}
 .count{color:var(--mute);font-size:15px;margin:10px 0 0}
+.vert{background:var(--bg2);border-block:1px solid var(--line)}
+.railnav{display:flex;gap:10px}
+.railnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.railnav button:hover,.railnav button:focus-visible{border-color:var(--ink)}
+.railnav svg{width:18px;height:18px}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(160px,19vw,220px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.phone{scroll-snap-align:start;text-decoration:none;display:flex;flex-direction:column;gap:6px;min-width:0}
+.screen{position:relative;aspect-ratio:9/16;border-radius:26px;border:7px solid #23201d;background:#000;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.screen::before{content:"";position:absolute;top:8px;left:50%;width:34%;height:14px;transform:translateX(-50%);background:#23201d;border-radius:99px;z-index:2}
+.screen img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .5s,transform .6s}
+.phone:hover .screen img,.phone:focus-visible .screen img{filter:none;transform:scale(1.04)}
+.phone:hover .go,.phone:focus-visible .go{opacity:1;transform:none}
+.screen .ig{font-size:18px;text-align:center;padding:0 12px}
+.phone .role{color:var(--red);font-size:13px;font-weight:500;margin:8px 0 0}
+.phone h3{font-size:19px;line-height:1.2}
+.phone .cl{color:var(--mute);font-size:14px;margin:0}
 .more{display:flex;justify-content:center;margin-top:44px}
 .more button{font:inherit;cursor:pointer;background:transparent;color:var(--ink)}
 .frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transform:scale(1.01);transition:filter .5s,transform .6s}
@@ -149,6 +165,7 @@ footer a{text-decoration:none}
   <ul>
     <li><a href="#work">Work</a></li>
     <li><a href="#bhayam">Bhayam</a></li>
+    <li><a href="#vertical">Vertical</a></li>
     <li><a href="#credits">About</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -205,6 +222,22 @@ footer a{text-decoration:none}
   </div>
 </section>
 
+<section class="band vert" id="vertical">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Vertical <em>films</em></h2>
+        <p class="lead" style="margin:10px 0 0">Shorts and reels made for the phone screen.</p>
+      </div>
+      <div class="railnav">
+        <button type="button" id="vprev" aria-label="Previous vertical films"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3L5 8l5 5"/></svg></button>
+        <button type="button" id="vnext" aria-label="Next vertical films"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3l5 5-5 5"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Vertical films, scroll sideways"></div>
+  </div>
+</section>
+
 <section class="band feature credits" id="credits">
   <div class="wrap">
     <h2>The <em>credits</em></h2>
@@ -253,15 +286,13 @@ footer a{text-decoration:none}
   const works = [
     {t:"Bhayam", type:"Short film", client:"Independent", cat:["direct"], img:"bhayam.jpg", url:Y("dx9vUjKc9jk"), d:"Award winner at Nikon Masters of Motion Season 2."},
     {t:"Me, Myself & I", type:"Web series", client:"11th Hour Productions", cat:["write"], img:"memyself.jpg", url:Y("Gacy9px-aMI"), d:"Penned the web series featuring Ahaana Krishna."},
-    {t:"Travel Now, Post Later", type:"Campaign", client:"Kerala Tourism", cat:["cowrite"], img:"v/pzZvzewz_Jo.jpg", url:Y("pzZvzewz_Jo"), d:"A campaign film and a set of shorts asking travellers to live the moment first.", eps:[["Main film",Y("pzZvzewz_Jo")],["Tea plantation",S("XgGZppecANo")],["Houseboat",S("pMMe8Hjvd5I")],["Beach",S("h4qKD4PqSFA")],["Chenda",S("BPcpms__fNQ")],["Elephant",S("lC4sUqhiXTU")]]},
+    {t:"Travel Now, Post Later", type:"Campaign", client:"Kerala Tourism", cat:["cowrite"], img:"v/pzZvzewz_Jo.jpg", url:Y("pzZvzewz_Jo"), d:"The campaign film asking travellers to live the moment first. Its five shorts are under Vertical films."},
     {t:"GST Amnesty", type:"Public campaign", client:"Kerala State GST", cat:["write","direct"], img:"v/ZJAxgKyb8RQ.jpg", url:Y("ZJAxgKyb8RQ"), d:"Wrote and directed this film for the Kerala State GST Department."},
     {t:"Ather Halo how-to series", type:"Product films", client:"Ather", cat:["direct"], img:"v/eImSpg8Imy0.jpg", url:Y("eImSpg8Imy0"), d:"Six short guides to the Ather Halo smart helmet.", eps:[["Turn on and pair",Y("eImSpg8Imy0")],["Halo Bit",Y("huF-Zv7SwjA")],["Music and calls",Y("DZD2oB5pFow")],["ChitChat",Y("zmqN_NtfhXc")],["Charging",Y("8Bpe_hRnF4Y")],["Cleaning",Y("2tqySoUhW-w")]]},
-    {t:"Ather Malayalam Dashboard", type:"Short", client:"Ather", cat:["cowrite"], img:"v/S3ro0L7OeW4.jpg", url:S("S3ro0L7OeW4"), d:"Featuring K.S. Chithra."},
     {t:"Milma Christmas cakes", type:"Advertisements", client:"Milma", cat:["direct"], img:"v/xkvrn39mOBM.jpg", url:Y("xkvrn39mOBM"), d:"A Christmas film and four product films for Milma's cake range.", eps:[["Christmas",Y("xkvrn39mOBM")],["Pudding cake",Y("lvIxMG--FPE")],["Butter plum cake",Y("qUdQiyJqpLA")],["Rich plum cake",Y("bLbpYNbCmEQ")],["Dates & carrot cake",Y("Q0CktABwQpc")]]},
     {t:"Invest Kerala Global Summit 2025", type:"Event film", client:"Invest Kerala", cat:["cowrite"], img:"v/2GVHUFyCSdM.jpg", url:Y("2GVHUFyCSdM"), d:"Film for the Invest Kerala Global Summit 2025."},
     {t:"Milma School Days", type:"Advertisements", client:"Milma", cat:["direct"], img:"v/cWSzN6x_WRk.jpg", url:Y("cWSzN6x_WRk"), d:"A back-to-school series in three films.", eps:[["Film 1",Y("cWSzN6x_WRk")],["Film 2",Y("ju06zd70GGQ")],["Film 3",Y("miJeUGlHo-A")]]},
     {t:"Vayomadhuram", type:"Advertisement", client:"Social Justice Dept, Kerala", cat:["direct"], img:"vayomadhuram.jpg", url:Y("8ulGVZUNkyY"), d:"On a government scheme supporting elderly people."},
-    {t:"GST Onam: the Maveli series", type:"Shorts", client:"Kerala State GST", cat:["write"], img:"v/jjBvaAW3g0c.jpg", url:S("jjBvaAW3g0c"), d:"Maveli visits a jewellery shop, a restaurant and a salon.", eps:[["Jewellery shop",S("jjBvaAW3g0c")],["Restaurant",S("k1nhZ_pH-0U")],["Salon",S("vG03X8SA5co")]]},
     {t:"Nikuthi Namukkum Naadinum", type:"Public campaign", client:"Kerala State GST", cat:["assoc"], img:"v/VzERqvjiaQw.jpg", url:Y("VzERqvjiaQw"), d:"Associate director on two films for the Kerala State GST Department.", eps:[["Film 1",Y("VzERqvjiaQw")],["Film 2",Y("ghUCZ4f046g")]]},
     {t:"70 Years of Keralam", type:"Film", client:"Keralam 70", cat:["cowrite"], img:"v/tR-YPQQ4H5M.jpg", url:Y("tR-YPQQ4H5M"), d:"Marking seventy years of Keralam."},
     {t:"Ather Halo Bit", type:"Advertisement", client:"Ather", cat:["cowrite"], img:"v/LMhPCc8XyZ0.jpg", url:Y("LMhPCc8XyZ0"), d:"Launch film for the Halo Bit."},
@@ -275,16 +306,31 @@ footer a{text-decoration:none}
     {t:"Milma Ice Creams", type:"Advertisement", client:"Milma", cat:["write"], img:"v/5pAeDOpxw24.jpg", url:Y("5pAeDOpxw24"), d:"Film for the Milma ice cream range."},
     {t:"Milma Pure Refreshers", type:"Advertisement", client:"Milma", cat:["write"], img:"v/1sc0twwkjOQ.jpg", url:Y("1sc0twwkjOQ"), d:"Film for Milma Pure Refreshers."},
     {t:"Milma Instant Ghee Upma", type:"Advertisement", client:"Milma", cat:["write"], img:"v/wYRmC9IXEdE.jpg", url:Y("wYRmC9IXEdE"), d:"Product film for Instant Ghee Upma."},
-    {t:"Pran Litchi Drink", type:"Shorts", client:"Pran", cat:["direct"], img:"v/HDQqkdEPEds.jpg", url:S("HDQqkdEPEds"), d:"Refresh on the spot, in two shorts.", eps:[["Short 1",S("HDQqkdEPEds")],["Short 2",S("KHmcOSqI9c4")]]},
-    {t:"Milma Diwali", type:"Short", client:"Milma", cat:["direct"], img:"v/Y9np99Y6x4A.jpg", url:S("Y9np99Y6x4A"), d:"Diwali short for Milma."},
-    {t:"Cricket Reel", type:"Short", client:"Kerala State GST", cat:["direct"], img:"v/u-c8JOCOWPY.jpg", url:S("u-c8JOCOWPY"), d:"A cricket-themed reel for the Kerala State GST Department."},
-    {t:"Moods Diwali", type:"Short", client:"Moods", cat:["write"], img:"v/A3LnpDHeB-Y.jpg", url:S("A3LnpDHeB-Y"), d:"Diwali short for Moods."},
-    {t:"Instagram films", type:"Reels", client:"Instagram", cat:["direct"], ig:true, url:"https://www.instagram.com/p/DccrWPZD7hA/", d:"Three recent films, on Instagram.", eps:[["Film 1","https://www.instagram.com/p/DccrWPZD7hA/"],["Film 2","https://www.instagram.com/p/DcXhuSrkaks/"],["Film 3","https://www.instagram.com/p/DcTqjYdkckh/"]]},
     {t:"Kerala Tourism", type:"Film", client:"Kerala Tourism", cat:["concept"], img:"kt.jpg", url:Y("kVQf6X1DGQM"), d:"Worked on this film for Kerala Tourism."},
     {t:"Milma Ice Cream", type:"Advertisement", client:"Milma", cat:["concept"], img:"milma.jpg", url:"https://www.facebook.com/reel/1457235057770725", d:"Developed the concept and script."},
     {t:"Nandini Milk", type:"Advertisement", client:"Nandini", cat:["concept"], img:"nandini.jpg", url:Y("Ud7ORi1oNjY"), d:"Created the concept and script."},
     {t:"Siso Shampoo", type:"Advertisement", client:"Siso", cat:["write"], img:"siso.jpg", url:Y("WzRMmk_qCbI"), d:"Wrote the script for this commercial."},
     {t:"Aim Britz", type:"Ad campaign", client:"Aim Britz", cat:["write"], img:"ab.jpg", url:Y("fy5WtZGVXZk"), d:"Wrote the script for the campaign."}
+  ];
+  /* Vertical films (Shorts and reels). Add new ones here. series groups them in the credits. */
+  const verticals = [
+    {t:"Malayalam Dashboard ft. K.S. Chithra", client:"Ather", cat:["cowrite"], img:"s/S3ro0L7OeW4.jpg", url:S("S3ro0L7OeW4")},
+    {t:"Tea plantation", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/XgGZppecANo.jpg", url:S("XgGZppecANo")},
+    {t:"Houseboat", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/pMMe8Hjvd5I.jpg", url:S("pMMe8Hjvd5I")},
+    {t:"Beach", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/h4qKD4PqSFA.jpg", url:S("h4qKD4PqSFA")},
+    {t:"Chenda", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/BPcpms__fNQ.jpg", url:S("BPcpms__fNQ")},
+    {t:"Elephant", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/lC4sUqhiXTU.jpg", url:S("lC4sUqhiXTU")},
+    {t:"Maveli at the jewellery shop", series:"GST Onam: the Maveli series", client:"Kerala State GST", cat:["write"], img:"s/jjBvaAW3g0c.jpg", url:S("jjBvaAW3g0c")},
+    {t:"Maveli at the restaurant", series:"GST Onam: the Maveli series", client:"Kerala State GST", cat:["write"], img:"s/k1nhZ_pH-0U.jpg", url:S("k1nhZ_pH-0U")},
+    {t:"Maveli at the salon", series:"GST Onam: the Maveli series", client:"Kerala State GST", cat:["write"], img:"s/vG03X8SA5co.jpg", url:S("vG03X8SA5co")},
+    {t:"Pran Litchi: Refresh on the spot", series:"Pran Litchi Drink", client:"Pran", cat:["direct"], img:"s/HDQqkdEPEds.jpg", url:S("HDQqkdEPEds")},
+    {t:"Pran Litchi: second spot", series:"Pran Litchi Drink", client:"Pran", cat:["direct"], img:"s/KHmcOSqI9c4.jpg", url:S("KHmcOSqI9c4")},
+    {t:"Milma Diwali", client:"Milma", cat:["direct"], img:"s/Y9np99Y6x4A.jpg", url:S("Y9np99Y6x4A")},
+    {t:"Cricket Reel", client:"Kerala State GST", cat:["direct"], img:"s/u-c8JOCOWPY.jpg", url:S("u-c8JOCOWPY")},
+    {t:"Moods Diwali", client:"Moods", cat:["write"], img:"s/A3LnpDHeB-Y.jpg", url:S("A3LnpDHeB-Y")},
+    {t:"Instagram reel 1", series:"Instagram reels", client:"Instagram", cat:["direct"], ig:true, url:"https://www.instagram.com/p/DccrWPZD7hA/"},
+    {t:"Instagram reel 2", series:"Instagram reels", client:"Instagram", cat:["direct"], ig:true, url:"https://www.instagram.com/p/DcXhuSrkaks/"},
+    {t:"Instagram reel 3", series:"Instagram reels", client:"Instagram", cat:["direct"], ig:true, url:"https://www.instagram.com/p/DcTqjYdkckh/"}
   ];
   const cats = [["all","All work"],["direct","Directed"],["write","Written"],["cowrite","Co-written"],["assoc","Associate director"],["concept","Concept & more"]];
   const roleName = {direct:"Director", write:"Writer", cowrite:"Co-writer", assoc:"Associate director", concept:"Concept & script"};
@@ -311,9 +357,22 @@ footer a{text-decoration:none}
       </div>
     </article>`).join("");
 
-  const total = works.reduce((a, w) => a + films(w), 0);
-  const clients = new Set(works.map(w => w.client).filter(c => c !== "Instagram")).size;
-  document.getElementById("count").textContent = `${works.length} projects, ${total} films, ${clients} clients and producers.`;
+  const total = works.reduce((a, w) => a + films(w), 0) + verticals.length;
+  const clients = new Set(works.concat(verticals).map(w => w.client).filter(c => c !== "Instagram")).size;
+  document.getElementById("count").textContent = `${total} films, including ${verticals.length} vertical films, for ${clients} clients and producers.`;
+
+  const rail = document.getElementById("rail");
+  rail.innerHTML = verticals.map(v => `
+    <a class="phone" href="${esc(v.url)}" target="_blank" rel="noopener">
+      <div class="screen">${v.ig ? `<div class="ig">${igIcon}Reel on Instagram</div>` : `<img src="img/${esc(v.img)}" alt="${esc(v.t)}" loading="lazy">`}<span class="go">Watch</span></div>
+      <p class="role">${esc(role(v))}</p>
+      <h3>${esc(v.t)}</h3>
+      <p class="cl">${esc(v.series ? v.client + ", " + v.series : v.client)}</p>
+    </a>`).join("");
+  const slide = dir => { const card = rail.querySelector(".phone"); if (card) rail.scrollBy({left: dir * (card.offsetWidth + 18) * 2, behavior: "smooth"}); };
+  document.getElementById("vprev").addEventListener("click", () => slide(-1));
+  document.getElementById("vnext").addEventListener("click", () => slide(1));
+  rail.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); slide(1); } if (e.key === "ArrowLeft") { e.preventDefault(); slide(-1); } });
 
   const STEP = 12;
   let shown = STEP, cur = "all";
@@ -342,7 +401,9 @@ footer a{text-decoration:none}
   const order = ["direct", "write", "cowrite", "assoc", "concept"];
   const label = {direct:"Directed by", write:"Written by", cowrite:"Co-written by", assoc:"Associate director", concept:"Concept & script"};
   document.getElementById("roll").innerHTML = order.map(r => {
-    const list = works.filter(w => w.cat.includes(r)).map(w => esc(w.t));
+    const names = works.filter(w => w.cat.includes(r)).map(w => w.t)
+      .concat(verticals.filter(v => v.cat.includes(r)).map(v => v.series || v.t));
+    const list = [...new Set(names)].map(esc);
     return list.length ? `<div><dt>${label[r]}</dt><dd>${list.join("<br>")}</dd></div>` : "";
   }).join("");
 
