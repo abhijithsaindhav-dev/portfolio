@@ -73,6 +73,17 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .play i{width:76px;height:76px;border-radius:50%;background:var(--red);display:grid;place-items:center;transition:transform .2s}
 .play:hover i,.play:focus-visible i{transform:scale(1.08)}
 .play svg{width:24px;fill:#fff;margin-left:4px}
+.mfeat{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.poster{margin:0;position:relative;aspect-ratio:2/3;max-width:420px;width:100%;justify-self:end;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 30px 60px -20px #000}
+.poster img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:filter .6s,transform .8s}
+.poster:hover img{filter:none;transform:scale(1.03)}
+.poster::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,255,255,.18);pointer-events:none}
+.kicker{font-family:"Bodoni Moda",serif;font-style:italic;color:var(--mute);margin:0 0 12px}
+.mtitle{font-size:clamp(44px,7vw,92px);letter-spacing:.08em;margin:14px 0 18px;background:linear-gradient(180deg,#f3d99a,#b8893a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mcred{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin:26px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+.mcred dt{font-family:"Bodoni Moda",serif;font-style:italic;color:var(--mute);font-size:15px}
+.mcred dd{margin:2px 0 0}
+@media(max-width:760px){.mfeat{grid-template-columns:1fr}.poster{justify-self:center;max-width:300px}.mcred{grid-template-columns:1fr}}
 .laurel{display:flex;align-items:center;gap:16px;margin:22px 0;padding:14px 0;border-block:1px solid var(--line)}
 .laurel img{width:92px;height:92px;filter:invert(1);flex:none}
 .laurel b{display:block;font-family:"Bodoni Moda",serif;font-weight:400;font-size:20px;line-height:1.2}
@@ -232,6 +243,24 @@ footer a{text-decoration:none}
       </div>
       <p class="lead">A short film I directed that earned acclaim and an award at Nikon Masters of Motion Season 2.</p>
       <a class="btn" href="https://www.youtube.com/watch?v=dx9vUjKc9jk" target="_blank" rel="noopener">Watch the film <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="band marco" id="marco">
+  <div class="wrap mfeat">
+    <figure class="poster"><img src="img/marco.jpg" alt="Poster of the feature film Marco" loading="lazy" width="720" height="1080"></figure>
+    <div>
+      <p class="kicker">On a feature film set</p>
+      <div class="meta"><span class="tag r">Assistant still photographer</span><span class="tag">Feature film, 2024</span></div>
+      <h2 class="mtitle">M A R C O</h2>
+      <p class="lead">I worked in the stills department of <em>Marco</em>, the Malayalam action thriller, as assistant still photographer.</p>
+      <dl class="mcred">
+        <div><dt>Written &amp; directed by</dt><dd>Haneef Adeni</dd></div>
+        <div><dt>Starring</dt><dd>Unni Mukundan</dd></div>
+        <div><dt>Produced by</dt><dd>Shareef Muhammed, Cubes Entertainments</dd></div>
+        <div><dt>Released</dt><dd>20 December 2024, worldwide</dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -492,7 +521,7 @@ footer a{text-decoration:none}
       .concat(verticals.filter(v => v.cat.includes(r)).map(v => v.series || v.t));
     const list = [...new Set(names)].map(esc);
     return list.length ? `<div><dt>${label[r]}</dt><dd>${list.join("<br>")}</dd></div>` : "";
-  }).join("");
+  }).join("") + `<div><dt>Assistant still photographer</dt><dd>Marco (feature film)</dd></div>`;
 
   document.getElementById("yr").textContent = new Date().getFullYear();
 }
