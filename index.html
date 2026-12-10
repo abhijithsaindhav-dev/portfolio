@@ -191,11 +191,6 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .roll dd{margin:0;text-align:left;font-size:17px;line-height:1.7}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start;text-align:left;margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
 .about h3{font-size:clamp(28px,3.6vw,40px)}
-.portrait{margin:36px 0 0;width:min(280px,100%);background:#efece6;padding:12px 12px 0;position:relative;box-shadow:0 24px 50px -24px #000;transition:transform .4s}
-.portrait:hover{transform:translateY(-4px)}
-.portrait::before{content:"";position:absolute;inset:6px;border:1px solid rgba(12,11,10,.14);pointer-events:none}
-.portrait img{width:100%;height:auto;display:block}
-.portrait figcaption{font-family:"Bodoni Moda",serif;font-style:italic;color:#57524b;text-align:center;padding:6px 0 14px;font-size:15px}
 .prints{position:relative;display:flex;margin:0 0 34px;padding-top:6px}
 .prints .print+.print{margin-left:-48px;margin-top:22px}
 .print.two{transform:rotate(4deg);z-index:1}
@@ -222,7 +217,7 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .socials svg{width:16px;height:16px;fill:currentColor}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer a{text-decoration:none}
-@media(max-width:820px){.feat,.contact .wrap,.about{grid-template-columns:minmax(0,1fr)}.portrait{width:min(240px,70%)}.prints{margin-top:8px}}
+@media(max-width:820px){.feat,.contact .wrap,.about{grid-template-columns:minmax(0,1fr)}.prints{margin-top:8px}}
 @media(max-width:600px){nav ul{gap:16px}.mono span{display:none}.hero{min-height:auto}.strip{transform:rotate(-2deg) scale(1.08)}.roll div{grid-template-columns:minmax(0,1fr);gap:4px}.roll dt,.roll dd{text-align:center}}
 @media(max-width:600px){nav ul{flex-wrap:nowrap;overflow-x:auto;gap:16px;width:100%;scrollbar-width:none}nav ul a{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){.run{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.reel{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
@@ -341,10 +336,7 @@ footer a{text-decoration:none}
     <p class="lead" style="margin:0 auto">Every project, by the part I played in it.</p>
     <dl class="roll" id="roll"></dl>
     <div class="about">
-      <div class="me">
-        <h3>Capturing the essence of a moment, and telling stories that <em>stay</em>.</h3>
-        <figure class="portrait"><img src="img/me-sketch.jpg" alt="Line sketch portrait of Abhijith Saindhav" loading="lazy" width="640" height="698"><figcaption>Abhijith Saindhav</figcaption></figure>
-      </div>
+      <h3>Capturing the essence of a moment, and telling stories that <em>stay</em>.</h3>
       <div>
         <p>I'm Abhijith Saindhav, a writer and director. I've worked on more than a hundred films for brands, government departments and producers, from thirty-second commercials and Instagram reels to a web series.</p>
         <p>My short film <em>Bhayam</em> won an award at Nikon Masters of Motion, and I worked as assistant still photographer on the feature film <em>Marco</em>. Whatever the length, I look for the quiet moment that makes a story stay.</p>
