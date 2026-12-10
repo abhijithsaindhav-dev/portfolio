@@ -115,6 +115,13 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .back .run span{font-size:clamp(30px,5vw,68px);color:var(--mute)}
 .back .run span:nth-child(even){color:var(--ink);-webkit-text-stroke:0;font-style:normal}
 .back .run span:nth-child(odd){font-style:italic}
+.run span{transition:color .35s,opacity .35s,-webkit-text-stroke-color .35s,transform .35s}
+.run span::after{transition:transform .5s,background .35s}
+.ticker:hover .run span{opacity:.3}
+.ticker .run span:hover{opacity:1;color:var(--red);-webkit-text-stroke:0;transform:translateY(-3px)}
+.ticker .run span:hover::after{transform:rotate(225deg);background:var(--ink)}
+.clients:hover .assoc{color:var(--ink)}
+.assoc{transition:color .35s}
 @keyframes tick{to{transform:translateX(-50%)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .railwrap{position:relative}
