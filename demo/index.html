@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhijith Saindhav (new design preview)</title>
+<meta name="description" content="Writer and director of commercials, brand films, short films and a web series. 111 films for 29 clients, a Nikon Masters of Motion award, and a feature film credit on Marco.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://abhijithsaindhav.online/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#0e0e0e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abhijith Saindhav">
+<meta property="og:title" content="Abhijith Saindhav, writer and director">
+<meta property="og:description" content="Writer and director of commercials, brand films, short films and a web series. 111 films for 29 clients, a Nikon Masters of Motion award, and a feature film credit on Marco.">
+<meta property="og:url" content="https://abhijithsaindhav.online/">
+<meta property="og:image" content="https://abhijithsaindhav.online/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Abhijith Saindhav", "jobTitle": "Writer and director", "url": "https://abhijithsaindhav.online/", "image": "https://abhijithsaindhav.online/img/share.jpg", "email": "mailto:abhijithsaindhav@gmail.com", "award": "Nikon Masters of Motion, Season 2 (2021), for the short film Bhayam", "sameAs": ["https://www.imdb.com/name/nm14865747/", "https://www.instagram.com/abhijith_saindhav/", "https://in.linkedin.com/in/abhijth-saindhav-27a368191"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* IDEA: through the viewfinder. The site opens as a camera viewfinder (REC, timecode, frame lines)
+   over a moving wall of his real frames; the rest reads like a bold film poster.
+   COLOUR: studio black, paper white, clapperboard yellow for action, a red REC dot.
+   TYPE: Anton (poster headlines) + Manrope (text). */
+:root{color-scheme:dark;--bg:#0e0e0e;--bg2:#171717;--ink:#f4f1ea;--mute:#9d9a93;--line:#2a2a2a;--y:#ffd23f;--rec:#ff3b30}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400}
+.d{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.wrap{width:min(1240px,100% - 2*max(5vw,16px));margin:0 auto}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--y);color:#000;padding:8px 14px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);transition:background .3s,backdrop-filter .3s}
+nav.solid{background:rgba(14,14,14,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Anton,sans-serif;font-size:22px;text-decoration:none;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--rec);box-shadow:0 0 12px var(--rec);animation:blink 1.4s steps(2) infinite}
+nav ul{display:flex;gap:clamp(14px,2.4vw,30px);list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:8px 0;position:relative}
+nav ul a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:var(--y);transition:right .25s}
+nav ul a:hover::after{right:0}
+nav .hire{background:var(--y);color:#000;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px;white-space:nowrap}
+nav .hire:hover{background:#fff}
+@keyframes blink{50%{opacity:.15}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.wall{position:absolute;inset:-20% -10%;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;transform:rotate(-8deg);z-index:-2;opacity:.7}
+.col{display:flex;flex-direction:column;gap:14px;animation:up 60s linear infinite}
+.col:nth-child(even){animation-name:down;animation-duration:70s}
+.col img{aspect-ratio:16/9;object-fit:cover;border-radius:6px;filter:saturate(.9)}
+@keyframes up{to{transform:translateY(-50%)}}
+@keyframes down{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(14,14,14,.5) 0%,rgba(14,14,14,.82) 62%,#0e0e0e 100%)}
+.vf{position:absolute;inset:clamp(70px,9vh,96px) max(5vw,16px) clamp(22px,4vh,40px);pointer-events:none;font:700 12px/1 Manrope,sans-serif;letter-spacing:.14em;color:rgba(244,241,234,.85)}
+.vf b{position:absolute;width:34px;height:34px;border:2px solid rgba(244,241,234,.8)}
+.vf b:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}
+.vf b:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}
+.vf b:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}
+.vf b:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.vf span{position:absolute}
+.vf .rec{top:16px;left:50px;display:flex;align-items:center;gap:8px}
+.vf .rec::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--rec);animation:blink 1.4s steps(2) infinite}
+.vf .fmt{top:16px;right:50px}
+.vf .tc{bottom:16px;left:50px;font-variant-numeric:tabular-nums}
+.vf .exp{bottom:16px;right:50px}
+.vf .cross{left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;opacity:.35}
+.vf .cross::before,.vf .cross::after{content:"";position:absolute;background:currentColor}
+.vf .cross::before{left:12px;top:0;width:2px;height:26px}.vf .cross::after{top:12px;left:0;height:2px;width:26px}
+.title{text-align:center;padding:120px 16px 90px;position:relative}
+.kick{display:inline-flex;align-items:center;gap:10px;background:rgba(255,210,63,.12);border:1px solid rgba(255,210,63,.4);color:var(--y);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:22px}
+.kick em{font-style:normal;display:inline-block;min-width:8.5ch;text-align:left}
+h1.d{font-size:clamp(64px,15vw,220px)}
+h1 .o{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
+h1 .s{display:block}
+h1 .s span{color:var(--y)}
+.title p{max-width:560px;margin:22px auto 0;color:#cfcbc3;font-size:clamp(16px,1.6vw,19px)}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px);background:var(--ink);color:#000}
+.btn.y{background:var(--y);border-color:var(--y);color:#000}
+.btn.y:hover{background:#fff;border-color:#fff}
+.btn svg{width:16px;height:16px}
+.stats{display:flex;justify-content:center;gap:clamp(22px,6vw,70px);margin-top:44px;flex-wrap:wrap}
+.stats div{text-align:center}
+.stats b{display:block;font:400 clamp(36px,5vw,56px)/1 Anton,sans-serif;color:var(--y)}
+.stats small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700}
+
+/* tape */
+.tape{background:var(--y);color:#000;overflow:hidden;transform:rotate(-2deg);margin:-14px -10px 0;position:relative;z-index:3;border-block:3px solid #000}
+.tape .run{display:flex;width:max-content;animation:slide 30s linear infinite}
+.tape span{font:400 clamp(26px,3.6vw,44px)/1 Anton,sans-serif;text-transform:uppercase;padding:14px 22px;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.tape span::after{content:"\2726";font-size:.6em}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(80px,11vw,140px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,50px)}
+.sh h2{font-size:clamp(48px,8vw,112px)}
+.sh h2 span{color:var(--y)}
+.sh .num{font:400 15px/1 Anton,sans-serif;color:var(--y);letter-spacing:.2em;display:block;margin-bottom:12px}
+.sh p{max-width:430px;color:var(--mute);margin:0}
+
+/* spotlight */
+.spots{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:18px}
+.spot{position:relative;border-radius:18px;overflow:hidden;background:var(--bg2);min-height:520px;display:flex;align-items:flex-end;text-decoration:none;isolation:isolate}
+.spot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.spot:hover>img{transform:scale(1.06)}
+.spot::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.05) 100%)}
+.spot .in{padding:clamp(22px,3vw,38px);width:100%}
+.chip{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);margin:0 6px 8px 0}
+.chip.y{background:var(--y);color:#000}
+.spot h3{font-size:clamp(54px,7vw,104px);margin:6px 0 10px}
+.spot p{margin:0;color:#d6d2ca;max-width:460px}
+.award{display:flex;align-items:center;gap:14px;margin:14px 0 4px}
+.award img{width:64px;height:64px}
+.award b{display:block;font-size:15px}.award small{color:var(--mute)}
+.playbig{position:absolute;top:clamp(22px,3vw,34px);right:clamp(22px,3vw,34px);width:84px;height:84px;border-radius:50%;background:var(--y);color:#000;display:grid;place-items:center;transition:transform .3s}
+.playbig::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--y);animation:pulse 2s ease-out infinite}
+@keyframes pulse{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+.spot:hover .playbig{transform:scale(1.1) rotate(8deg)}
+.playbig svg{width:28px;height:28px;margin-left:4px}
+.marco .in dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0 0;font-size:14px}
+.marco dt{color:var(--mute)}.marco dd{margin:0;font-weight:700}
+.marco>img{object-position:center 20%}
+.spot.bh::before{background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.1) 80%),linear-gradient(to top,rgba(0,0,0,.85),transparent 60%)}
+.spot.bh>img{object-position:70% center}
+
+/* work */
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:800 13px/1 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tabs button:hover{border-color:var(--y)}
+.tabs button[aria-pressed=true]{background:var(--y);color:#000;border-color:var(--y)}
+.tabs sup{font-size:10px;margin-left:4px;opacity:.7}
+.count{color:var(--mute);font-size:14px;margin:18px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 20px}
+.card{display:flex;flex-direction:column;gap:12px}
+.card .fr{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--bg2);display:block}
+.card .fr img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}
+.card .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.5),transparent 55%);opacity:.8}
+.card:hover .fr img{transform:scale(1.07)}
+.card .pl{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:var(--y);color:#000;display:grid;place-items:center;transform:scale(.4);opacity:0;transition:transform .3s cubic-bezier(.3,1.6,.5,1),opacity .2s;z-index:2}
+.card .pl svg{width:22px;height:22px;margin-left:3px}
+.card:hover .pl,.card .fr:focus-visible .pl{transform:scale(1);opacity:1}
+.card .tag{position:absolute;left:12px;top:12px;z-index:2;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.card .eps-n{position:absolute;right:12px;bottom:12px;z-index:2;background:var(--y);color:#000;font-size:11px;font-weight:800;padding:5px 10px;border-radius:999px}
+.card .role{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--y);margin:0}
+.card h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:24px;line-height:1.05}
+.card h3 a{text-decoration:none}.card h3 a:hover{color:var(--y)}
+.card p.ds{margin:0;color:var(--mute);font-size:14.5px}
+.eps{display:flex;flex-wrap:wrap;gap:6px}
+.eps a{font-size:12.5px;font-weight:700;text-decoration:none;padding:5px 10px;border:1px solid var(--line);border-radius:999px}
+.eps a:hover{border-color:var(--y);color:var(--y)}
+.more{text-align:center;margin-top:44px}
+.empty{color:var(--mute);text-align:center}
+
+/* shorts */
+.shorts{background:var(--y);color:#000}
+.shorts .sh p{color:#3b3410}
+.shorts .sh h2 span{color:#000;-webkit-text-stroke:0;background:#000;color:var(--y);padding:0 .12em}
+.railwrap{position:relative}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5vw,16px) 20px;scrollbar-width:none;scroll-padding:0 max(5vw,16px)}
+.rail::-webkit-scrollbar{display:none}
+.phone{flex:0 0 clamp(190px,19vw,230px);scroll-snap-align:start;text-decoration:none;color:#000}
+.screen{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:5px solid #000;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.phone:hover .screen{transform:translateY(-8px) rotate(-1.5deg)}
+.screen img{width:100%;height:100%;object-fit:cover}
+.screen .pl{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--y);display:grid;place-items:center;opacity:0;transform:scale(.5);transition:.3s}
+.screen .pl svg{width:20px;height:20px;margin-left:3px}
+.phone:hover .pl{opacity:1;transform:scale(1)}
+.badge{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:5px;font-size:11px;font-weight:800;background:rgba(0,0,0,.65);color:#fff;padding:5px 9px;border-radius:999px}
+.badge svg{width:12px;height:12px;fill:currentColor}
+.phone .role{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:12px 0 2px;opacity:.7}
+.phone h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:19px;line-height:1.1}
+.phone .cl{font-size:13px;margin:4px 0 0;opacity:.75}
+.edge{position:absolute;top:calc(50% - 60px);z-index:3;width:54px;height:54px;border-radius:50%;border:0;background:#000;color:var(--y);display:grid;place-items:center;cursor:pointer;transition:opacity .2s,transform .2s}
+.edge:hover{transform:scale(1.08)}
+.edge svg{width:20px;height:20px}
+.edge.left{left:max(2vw,8px)}.edge.right{right:max(2vw,8px)}
+.edge.off{opacity:0;pointer-events:none}
+
+/* clients */
+.clients{text-align:center}
+.clients .sh{justify-content:center;text-align:center}
+.names{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;font:400 clamp(26px,4.4vw,60px)/1.12 Anton,sans-serif;text-transform:uppercase}
+.names span{color:#6f6c66;transition:color .25s,transform .25s;cursor:default;display:inline-flex;align-items:center}
+.names span::after{content:"/";color:#3a3a3a;margin:0 .35em;font-size:.7em}
+.names span:last-child::after{content:none}
+.names span:hover{color:var(--y);transform:translateY(-3px)}
+.names span.lit{color:var(--ink)}
+
+/* about */
+.about{background:var(--bg2);border-block:1px solid var(--line)}
+.ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:start}
+.ab h2{font-size:clamp(44px,6.4vw,92px)}
+.ab h2 span{color:var(--y)}
+.ab p{color:#cfcbc3;margin:0 0 18px;font-size:17px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.skills span{border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:34px}
+.big div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.big b{display:block;font:400 clamp(40px,4.6vw,60px)/1 Anton,sans-serif;color:var(--y)}
+.big small{color:var(--mute);font-weight:700;font-size:13px}
+
+/* contact */
+.contact{position:relative;overflow:hidden}
+.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.contact h2{font-size:clamp(60px,10vw,150px)}
+.contact h2 .o{color:transparent;-webkit-text-stroke:2px var(--ink);display:block}
+.contact h2 .y{color:var(--y)}
+.contact .lead{color:var(--mute);font-size:18px;margin:20px 0 30px;max-width:480px}
+.mail{display:inline-block;font:400 clamp(22px,3vw,38px)/1.1 Anton,sans-serif;text-decoration:none;border-bottom:3px solid var(--y);padding-bottom:6px;overflow-wrap:anywhere;letter-spacing:.02em}
+.mail:hover{color:var(--y)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.acts a{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:800;font-size:14px;transition:.2s}
+.acts a:hover{border-color:var(--y);color:var(--y)}
+.acts a.wa{background:#25d366;border-color:#25d366;color:#000}
+.acts a.wa:hover{background:#fff;border-color:#fff;color:#000}
+.acts svg{width:18px;height:18px;fill:currentColor}
+.shots{position:relative;width:100%;max-width:540px;aspect-ratio:1/1.08;margin-inline:auto}
+.shot{position:absolute;margin:0;width:60%;background:#fff;padding:10px 10px 0;border-radius:4px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.shot img{aspect-ratio:4/5;object-fit:cover;width:100%;height:auto;filter:contrast(1.05)}
+.shot figcaption{font:400 15px/1 Anton,sans-serif;text-transform:uppercase;color:#111;letter-spacing:.08em;padding:12px 2px;display:flex;justify-content:space-between}
+.shot figcaption i{font-style:normal;color:var(--rec)}
+.shot.a{left:3%;top:2%;transform:rotate(-6deg)}
+.shot.b{right:3%;bottom:0;transform:rotate(5deg)}
+.shot:hover{transform:rotate(0) scale(1.04);z-index:2}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mute);font-size:14px}
+footer a{text-decoration:none}footer a:hover{color:var(--y)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+@media(max-width:900px){.spots,.ab,.ct{grid-template-columns:minmax(0,1fr)}.spot{min-height:440px}.wall{grid-template-columns:repeat(3,1fr)}.wall .col:nth-child(n+4){display:none}}
+@media(max-width:760px){nav ul{display:none}.vf .fmt,.vf .exp{display:none}.title{padding:110px 8px 80px}h1 .o{-webkit-text-stroke:1.5px var(--ink)}.edge{display:none}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px;max-width:320px;margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+<nav id="nav" aria-label="Main">
+  <a class="logo" href="#top"><i></i>SAINDHAV</a>
+  <ul>
+    <li><a href="#spotlight">Spotlight</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#shorts">Shorts</a></li>
+    <li><a href="#clients">Clients</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a class="hire" href="#contact">Let's talk</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wall" id="wall" aria-hidden="true"></div>
+  <div class="vf" aria-hidden="true"><b></b><b></b><b></b><b></b><span class="rec">REC</span><span class="fmt">4K &middot; 25P &middot; 2.39:1</span><span class="tc" id="tc">00:00:00:00</span><span class="exp">ISO 800 &middot; F2.8 &middot; 1/50</span><span class="cross"></span></div>
+  <div class="title">
+    <div class="kick">Now showing &middot; <em id="word">Writer</em></div>
+    <h1 class="d"><span class="o">Abhijith</span><span class="s">Saindhav<span>.</span></span></h1>
+    <p>Writer and director of commercials, brand films, short films and a web series. Stories with an eye for the quiet moment.</p>
+    <div class="cta">
+      <a class="btn y" href="#work">Watch the work <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></a>
+      <a class="btn" href="#contact">Start a project</a>
+    </div>
+    <div class="stats">
+      <div><b id="sFilms">111</b><small>Films</small></div>
+      <div><b id="sClients">29</b><small>Clients</small></div>
+      <div><b>1</b><small>Nikon award</small></div>
+      <div><b>1</b><small>Feature film</small></div>
+    </div>
+  </div>
+</header>
+
+<div class="tape" aria-hidden="true"><div class="run"><span>Writer</span><span>Director</span><span>Commercials</span><span>Brand films</span><span>Short films</span><span>Web series</span><span>Reels</span><span>Writer</span><span>Director</span><span>Commercials</span><span>Brand films</span><span>Short films</span><span>Web series</span><span>Reels</span></div></div>
+
+<section id="spotlight">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="num">01 / Spotlight</span><h2 class="d">The <span>big</span> ones</h2></div><p>An award-winning short film, and a feature film set.</p></div>
+    <div class="spots">
+      <a class="spot bh rv" href="https://www.youtube.com/watch?v=dx9vUjKc9jk" target="_blank" rel="noopener">
+        <img src="../img/bhayam.jpg" alt="Still from the short film Bhayam" loading="lazy">
+        <span class="playbig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <div class="in">
+          <span class="chip y">Director</span><span class="chip">Short film</span>
+          <h3 class="d">Bhayam</h3>
+          <div class="award"><img src="../img/award.png" alt="" width="64" height="64"><div><b>Award winner, Nikon Masters of Motion</b><small>Season 2, 2021</small></div></div>
+          <p>A short film I directed that earned acclaim and an award. Click to watch it on YouTube.</p>
+        </div>
+      </a>
+      <div class="spot marco rv">
+        <img src="../img/marco.jpg" alt="Poster of the feature film Marco" loading="lazy">
+        <div class="in">
+          <span class="chip y">Assistant still photographer</span><span class="chip">Feature film, 2024</span>
+          <h3 class="d">Marco</h3>
+          <p>In the stills department of the Malayalam action thriller.</p>
+          <dl><dt>Director</dt><dd>Haneef Adeni</dd><dt>Starring</dt><dd>Unni Mukundan</dd><dt>Producer</dt><dd>Cubes Entertainments</dd><dt>Released</dt><dd>20 December 2024</dd></dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh rv">
+      <div><span class="num">02 / Work</span><h2 class="d">Selected <span>work</span></h2><p class="count" id="count"></p></div>
+      <div class="tabs" role="group" aria-label="Filter by role" id="tabs"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nothing in this category yet.</p>
+    <div class="more"><button type="button" class="btn" id="more">Show more work</button></div>
+  </div>
+</section>
+
+<section class="shorts" id="shorts">
+  <div class="wrap"><div class="sh rv"><div><span class="num" style="color:#000">03 / Shorts &amp; reels</span><h2 class="d">Made for the <span>scroll</span></h2></div><p>Shorts and reels, framed 9:16 for the phone in your hand.</p></div></div>
+  <div class="railwrap">
+    <button type="button" class="edge left" id="vprev" aria-label="Previous shorts and reels"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3L5 8l5 5"/></svg></button>
+    <div class="rail" id="rail" tabindex="0" aria-label="Shorts and reels, scroll sideways"></div>
+    <button type="button" class="edge right" id="vnext" aria-label="Next shorts and reels"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3l5 5-5 5"/></svg></button>
+  </div>
+</section>
+
+<section class="clients" id="clients">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="num">04 / Clients</span><h2 class="d">Trusted <span>by</span></h2></div></div>
+    <p class="names rv" id="names"></p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap ab">
+    <div class="rv">
+      <span class="num" style="font:400 15px/1 Anton,sans-serif;color:var(--y);letter-spacing:.2em;display:block;margin-bottom:12px">05 / About</span>
+      <h2 class="d">Capturing the moment. Telling stories that <span>stay.</span></h2>
+      <div class="big">
+        <div><b id="bFilms">111</b><small>films written, directed or co-created</small></div>
+        <div><b id="bClients">29</b><small>brands, departments and producers</small></div>
+        <div><b id="bShorts">30</b><small>shorts and reels for the phone</small></div>
+        <div><b>2021</b><small>Nikon Masters of Motion award</small></div>
+      </div>
+    </div>
+    <div class="rv">
+      <p>I'm Abhijith Saindhav, a writer and director. I've worked on more than a hundred films for brands, government departments and producers, from thirty-second commercials and Instagram reels to a web series.</p>
+      <p>My short film <em>Bhayam</em> won an award at Nikon Masters of Motion, and I worked as assistant still photographer on the feature film <em>Marco</em>. Whatever the length, I look for the quiet moment that makes a story stay.</p>
+      <div class="skills"><span>Direction</span><span>Screenwriting</span><span>Concept development</span><span>Photography</span><span>Design</span></div>
+      <a class="btn" href="https://www.imdb.com/name/nm14865747/" target="_blank" rel="noopener">Full filmography on IMDb <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12L12 4M6 4h6v6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap ct">
+    <div class="rv">
+      <span class="num" style="font:400 15px/1 Anton,sans-serif;color:var(--y);letter-spacing:.2em;display:block;margin-bottom:12px">06 / Contact</span>
+      <h2 class="d"><span class="o">Let's</span>make it <span class="y">roll.</span></h2>
+      <p class="lead">Films, commercials, scripts or concepts. Tell me about your story.</p>
+      <a class="mail" href="mailto:abhijithsaindhav@gmail.com">abhijithsaindhav@gmail.com</a>
+      <div class="acts">
+        <a class="wa" href="https://wa.me/917293864482" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chat on WhatsApp</a>
+        <a href="https://www.instagram.com/abhijith_saindhav/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.3 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.3-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg>Instagram</a>
+        <a href="https://in.linkedin.com/in/abhijth-saindhav-27a368191" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.69V21h-4z"/></svg>LinkedIn</a>
+        <a href="https://www.imdb.com/name/nm14865747/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V7a2 2 0 012-2zm1.5 3.5v7h1.6v-7zm3 0v7H10v-4l.8 4h1l.8-4v4h1.4v-7h-2l-.7 3.6-.7-3.6zm7 0v7h1.8c1.4 0 2.2-.7 2.2-2v-3c0-1.3-.8-2-2.2-2zm1.5 1.3h.3c.4 0 .6.2.6.7v3c0 .5-.2.7-.6.7H17z"/></svg>IMDb</a>
+      </div>
+    </div>
+    <div class="shots rv">
+      <figure class="shot a"><img src="../img/me-set.jpg" alt="Abhijith Saindhav on location with a camera" loading="lazy" width="800" height="1000"><figcaption>On location <i>&#9679; Rec</i></figcaption></figure>
+      <figure class="shot b"><img src="../img/me-smile.jpg" alt="Abhijith Saindhav smiling on set" loading="lazy" width="800" height="1000"><figcaption>On set <i>Take 1</i></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>&copy; <span id="yr">2026</span> Abhijith Saindhav</span>
+  <a href="#top">Back to the top &uarr;</a>
+</footer>
+<p class="sr" id="clientList"></p>
+
+<script>
+{
+  /* Add new works here, best first. cat: direct, write, cowrite, assoc, concept (one or more).
+     img is inside the img folder. eps lists the episodes or extra films of a series. */
+  const Y = id => "https://www.youtube.com/watch?v=" + id;
+  const S = id => "https://www.youtube.com/shorts/" + id;
+  const works = [
+    {t:"Bhayam", type:"Short film", client:"Independent", cat:["direct"], img:"bhayam.jpg", url:Y("dx9vUjKc9jk"), d:"Award winner at Nikon Masters of Motion Season 2."},
+    {t:"Me, Myself & I", type:"Web series", client:"11th Hour Productions", cat:["write"], img:"memyself.jpg", url:Y("Gacy9px-aMI"), d:"Penned the web series featuring Ahaana Krishna."},
+    {t:"Travel Now, Post Later", type:"Campaign", client:"Kerala Tourism", cat:["cowrite"], img:"v/pzZvzewz_Jo.jpg", url:Y("pzZvzewz_Jo"), d:"The campaign film asking travellers to live the moment first. Its five shorts are under Made for the scroll."},
+    {t:"GST Amnesty", type:"Public campaign", client:"Kerala State GST", cat:["write","direct"], img:"v/ZJAxgKyb8RQ.jpg", url:Y("ZJAxgKyb8RQ"), d:"Wrote and directed this film for the Kerala State GST Department."},
+    {t:"Ather Halo how-to series", type:"Product films", client:"Ather", cat:["direct"], img:"v/eImSpg8Imy0.jpg", url:Y("eImSpg8Imy0"), d:"Six short guides to the Ather Halo smart helmet.", eps:[["Turn on and pair",Y("eImSpg8Imy0")],["Halo Bit",Y("huF-Zv7SwjA")],["Music and calls",Y("DZD2oB5pFow")],["ChitChat",Y("zmqN_NtfhXc")],["Charging",Y("8Bpe_hRnF4Y")],["Cleaning",Y("2tqySoUhW-w")]]},
+    {t:"Milma Christmas cakes", type:"Advertisements", client:"Milma", cat:["direct"], img:"v/xkvrn39mOBM.jpg", url:Y("xkvrn39mOBM"), d:"A Christmas film and four product films for Milma's cake range.", eps:[["Christmas",Y("xkvrn39mOBM")],["Pudding cake",Y("lvIxMG--FPE")],["Butter plum cake",Y("qUdQiyJqpLA")],["Rich plum cake",Y("bLbpYNbCmEQ")],["Dates & carrot cake",Y("Q0CktABwQpc")]]},
+    {t:"Invest Kerala Global Summit 2025", type:"Event film", client:"Invest Kerala", cat:["cowrite"], img:"v/2GVHUFyCSdM.jpg", url:Y("2GVHUFyCSdM"), d:"Film for the Invest Kerala Global Summit 2025."},
+    {t:"Milma School Days", type:"Advertisements", client:"Milma", cat:["direct"], img:"v/cWSzN6x_WRk.jpg", url:Y("cWSzN6x_WRk"), d:"A back-to-school series in three films.", eps:[["Film 1",Y("cWSzN6x_WRk")],["Film 2",Y("ju06zd70GGQ")],["Film 3",Y("miJeUGlHo-A")]]},
+    {t:"Vayomadhuram", type:"Advertisement", client:"Social Justice Dept, Kerala", cat:["direct"], img:"vayomadhuram.jpg", url:Y("8ulGVZUNkyY"), d:"On a government scheme supporting elderly people."},
+    {t:"Nikuthi Namukkum Naadinum", type:"Public campaign", client:"Kerala State GST", cat:["assoc"], img:"v/VzERqvjiaQw.jpg", url:Y("VzERqvjiaQw"), d:"Associate director on two films for the Kerala State GST Department.", eps:[["Film 1",Y("VzERqvjiaQw")],["Film 2",Y("ghUCZ4f046g")]]},
+    {t:"70 Years of Keralam", type:"Film", client:"Keralam 70", cat:["cowrite"], img:"v/tR-YPQQ4H5M.jpg", url:Y("tR-YPQQ4H5M"), d:"Marking seventy years of Keralam."},
+    {t:"Ather Halo Bit", type:"Advertisement", client:"Ather", cat:["cowrite"], img:"v/LMhPCc8XyZ0.jpg", url:Y("LMhPCc8XyZ0"), d:"Launch film for the Halo Bit."},
+    {t:"Milma Onam", type:"Advertisement", client:"Milma", cat:["cowrite"], img:"v/1tldmWgUffs.jpg", url:Y("1tldmWgUffs"), d:"Onam film celebrating the season together."},
+    {t:"Milma Nutrilevel", type:"Advertisement", client:"Milma", cat:["write"], img:"v/73JbQQ5adhU.jpg", url:Y("73JbQQ5adhU"), d:"Nutrition, taken to another level."},
+    {t:"Milma Children's Day", type:"Advertisement", client:"Milma", cat:["write"], img:"v/7EZBngQaBz4.jpg", url:Y("7EZBngQaBz4"), d:"A little goodness and a lot of imagination."},
+    {t:"Nammude Onam, Nammude Milma", type:"Advertisement", client:"Milma", cat:["write"], img:"v/4PC9X0UxY74.jpg", url:Y("4PC9X0UxY74"), d:"Onam campaign film for Milma."},
+    {t:"Mamaearth Tea Tree Face Wash", type:"Advertisement", client:"Mamaearth", cat:["cowrite"], img:"v/1Y28bQ3oGyA.jpg", url:Y("1Y28bQ3oGyA"), d:"Product film for the Tea Tree face wash."},
+    {t:"Milma Curd", type:"Advertisement", client:"Milma", cat:["cowrite"], img:"v/Ppm7cM9DLiw.jpg", url:Y("Ppm7cM9DLiw"), d:"Good curd from good milk."},
+    {t:"Milma Day to Day Dairy Whitener", type:"Advertisement", client:"Milma", cat:["cowrite"], img:"v/0xDZ1r1OwYQ.jpg", url:Y("0xDZ1r1OwYQ"), d:"Product film for Day to Day dairy whitener."},
+    {t:"Milma Ice Creams", type:"Advertisement", client:"Milma", cat:["write"], img:"v/5pAeDOpxw24.jpg", url:Y("5pAeDOpxw24"), d:"Film for the Milma ice cream range."},
+    {t:"Milma Pure Refreshers", type:"Advertisement", client:"Milma", cat:["write"], img:"v/1sc0twwkjOQ.jpg", url:Y("1sc0twwkjOQ"), d:"Film for Milma Pure Refreshers."},
+    {t:"Milma Instant Ghee Upma", type:"Advertisement", client:"Milma", cat:["write"], img:"v/wYRmC9IXEdE.jpg", url:Y("wYRmC9IXEdE"), d:"Product film for Instant Ghee Upma."},
+    {t:"Kerala Tourism", type:"Film", client:"Kerala Tourism", cat:["concept"], img:"kt.jpg", url:Y("kVQf6X1DGQM"), d:"Worked on this film for Kerala Tourism."},
+    {t:"Milma Ice Cream", type:"Advertisement", client:"Milma", cat:["concept"], img:"milma.jpg", url:"https://www.facebook.com/reel/1457235057770725", d:"Developed the concept and script."},
+    {t:"Nandini Milk", type:"Advertisement", client:"Nandini", cat:["concept"], img:"nandini.jpg", url:Y("Ud7ORi1oNjY"), d:"Created the concept and script."},
+    {t:"Siso Shampoo", type:"Advertisement", client:"Siso", cat:["write"], img:"siso.jpg", url:Y("WzRMmk_qCbI"), d:"Wrote the script for this commercial."},
+    {t:"Aim Britz", type:"Ad campaign", client:"Aim Britz", cat:["write"], img:"ab.jpg", url:Y("fy5WtZGVXZk"), d:"Wrote the campaign film and two brand videos.", eps:[["Campaign",Y("fy5WtZGVXZk")],["Brand video 1",Y("oTe4A5Jyx78")],["Brand video 2",Y("89IMm2lP4-o")]]},
+    {t:"Stories by GoodLife", type:"Branded series", client:"GoodLife", cat:["write"], img:"v/9smp75eaFbE.jpg", url:Y("9smp75eaFbE"), d:"Wrote a thirteen-part series of short stories.", eps:[["Part 1",Y("9smp75eaFbE")],["Part 2",Y("jbsslqRLE7Y")],["Part 3",Y("g4UAks0QQv0")],["Part 4",Y("2KNHNxX8Tgc")],["Part 5",Y("J3YaYVyr-qc")],["Part 6",Y("zGK2GZmELok")],["Part 7",Y("MFTyOzCLDGA")],["Part 8",Y("ndVADJzH6h0")],["Part 9",Y("U7Y_QFtmvSw")],["Part 10",Y("IHBzZfNpWis")],["Part 11",Y("xEMxetYZ0hE")],["Part 12",Y("fYUxPqwRAZ0")],["Part 13",Y("WnWkohlcWm0")]]},
+    {t:"The Holiday Shop", type:"Brand films & TVCs", client:"The Holiday Shop", cat:["write"], img:"v/efL_k5yajzE.jpg", url:Y("efL_k5yajzE"), d:"Two brand films, one with Lalu Alex, and two EZ Holidays TVCs.", eps:[["Legends Tell the Best Stories",Y("efL_k5yajzE")],["A Daughter's Dream",Y("aewUn8Ax1N4")],["EZ Holidays 1",Y("1yeZcZ5OCYA")],["EZ Holidays 2",Y("qlcoF9HGBtU")]]},
+    {t:"Srikara Gold", type:"Telugu advertisements", client:"Srikara Gold", cat:["write"], img:"v/HnvMIG6qImM.jpg", url:Y("HnvMIG6qImM"), d:"Emotional ads for a Telugu jewellery brand.", eps:[["Film 1",Y("HnvMIG6qImM")],["Film 2",Y("Gw5iEXHRwIk")],["Showreel",Y("H-KlEMvIhC8")]]},
+    {t:"A Home for Every Generation", type:"TVC", client:"Cordon Builders", cat:["write"], img:"v/_hKYKQj5FAY.jpg", url:Y("_hKYKQj5FAY")},
+    {t:"A Story That Feels Like Home", type:"Brand film", client:"Atlas Interiors", cat:["write"], img:"v/usoA-Wgjs28.jpg", url:Y("usoA-Wgjs28"), d:"Featuring Jagadish."},
+    {t:"New logo reveal", type:"AI brand film", client:"Agappe Diagnostics", cat:["write"], img:"v/90-72DsZbuI.jpg", url:Y("90-72DsZbuI")},
+    {t:"Transforming Walls", type:"TVC", client:"Surfa Coats", cat:["write"], img:"v/EtWcT-hxZXo.jpg", url:Y("EtWcT-hxZXo")},
+    {t:"Drivecations", type:"Ad campaign", client:"Kerala Tourism", cat:["assoc"], img:"v/SbNPLWIGZzU.jpg", url:Y("SbNPLWIGZzU"), d:"Six road-trip films for Kerala Tourism, each with a different kind of traveller.", eps:[["Old couple",Y("SbNPLWIGZzU")],["Bangalore couple",Y("_7e4BJRmeAQ")],["Tamil family",Y("VkBwcnS-U-o")],["Solo traveller",Y("W-EWNK0KazU")],["Small family",Y("3Oqn_DcmG64")],["Three friends",Y("oOqT6pfcUGQ")]]},
+    {t:"Bhima Jewellery", type:"Advertisements", client:"Bhima Jewellery", cat:["assoc"], img:"v/s3rov4ui2Nw.jpg", url:Y("s3rov4ui2Nw"), eps:[["Family",Y("s3rov4ui2Nw")],["Bhima Yuva: Cafe",Y("Nq4-pMVeFOU")]]},
+    {t:"Malayala Manorama", type:"Advertisements", client:"Malayala Manorama", cat:["assoc"], img:"v/ByMSd57vwbI.jpg", url:Y("ByMSd57vwbI"), eps:[["Malayala Manorama",Y("ByMSd57vwbI")],["Thozhilveedhi",Y("UPo3hRj0JdE")]]},
+    {t:"PMS College", type:"Brand videos", client:"PMS College", cat:["assoc"], img:"v/9hVBcwbLIlw.jpg", url:Y("9hVBcwbLIlw"), eps:[["PMS Dental College",Y("9hVBcwbLIlw")],["Corporate video",Y("_fq6aWBdK_s")]]},
+    {t:"Guidehouse", type:"Brand video", client:"Guidehouse", cat:["assoc"], img:"v/v8Eph5CD5oo.jpg", url:Y("v8Eph5CD5oo")},
+    {t:"Happyweddings.com", type:"Commercial", client:"Happyweddings.com", cat:["assoc"], img:"v/iv8vbojj-4w.jpg", url:Y("iv8vbojj-4w")},
+    {t:"Varoo, Namukku Orumichu Jeevikkam", type:"Short film", client:"Sravia", cat:["assoc"], img:"v/8RihVxKqTyU.jpg", url:Y("8RihVxKqTyU")},
+    {t:"Sravia showreel 2021", type:"Showreel", client:"Sravia", cat:["assoc"], img:"v/rfu30b_W-Ic.jpg", url:Y("rfu30b_W-Ic")}
+  ];
+  /* Vertical films (Shorts and reels). Add new ones here. series groups them in the credits. */
+  const verticals = [
+    {t:"Malayalam Dashboard ft. K.S. Chithra", client:"Ather", cat:["cowrite"], img:"s/S3ro0L7OeW4.jpg", url:S("S3ro0L7OeW4")},
+    {t:"Tea plantation", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/XgGZppecANo.jpg", url:S("XgGZppecANo")},
+    {t:"Houseboat", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/pMMe8Hjvd5I.jpg", url:S("pMMe8Hjvd5I")},
+    {t:"Beach", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/h4qKD4PqSFA.jpg", url:S("h4qKD4PqSFA")},
+    {t:"Chenda", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/BPcpms__fNQ.jpg", url:S("BPcpms__fNQ")},
+    {t:"Elephant", series:"Travel Now, Post Later shorts", client:"Kerala Tourism", cat:["cowrite"], img:"s/lC4sUqhiXTU.jpg", url:S("lC4sUqhiXTU")},
+    {t:"Maveli at the jewellery shop", series:"GST Onam: the Maveli series", client:"Kerala State GST", cat:["write"], img:"s/jjBvaAW3g0c.jpg", url:S("jjBvaAW3g0c")},
+    {t:"Maveli at the restaurant", series:"GST Onam: the Maveli series", client:"Kerala State GST", cat:["write"], img:"s/k1nhZ_pH-0U.jpg", url:S("k1nhZ_pH-0U")},
+    {t:"Maveli at the salon", series:"GST Onam: the Maveli series", client:"Kerala State GST", cat:["write"], img:"s/vG03X8SA5co.jpg", url:S("vG03X8SA5co")},
+    {t:"Pran Litchi: Refresh on the spot", series:"Pran Litchi Drink", client:"Pran", cat:["direct"], img:"s/HDQqkdEPEds.jpg", url:S("HDQqkdEPEds")},
+    {t:"Pran Litchi: second spot", series:"Pran Litchi Drink", client:"Pran", cat:["direct"], img:"s/KHmcOSqI9c4.jpg", url:S("KHmcOSqI9c4")},
+    {t:"Milma Diwali", client:"Milma", cat:["direct"], img:"s/Y9np99Y6x4A.jpg", url:S("Y9np99Y6x4A")},
+    {t:"Cricket Reel", client:"Kerala State GST", cat:["direct"], img:"s/u-c8JOCOWPY.jpg", url:S("u-c8JOCOWPY")},
+    {t:"Moods Diwali", client:"Moods", cat:["write"], img:"s/A3LnpDHeB-Y.jpg", url:S("A3LnpDHeB-Y")},
+    {t:"Onam: get your GST registration", series:"GST Onam reels", client:"Kerala State GST", cat:["direct"], img:"s/ig_DccrWPZD7hA.jpg", insta:true, url:"https://www.instagram.com/p/DccrWPZD7hA/"},
+    {t:"Onam shopping: ask for the bill", series:"GST Onam reels", client:"Kerala State GST", cat:["direct"], img:"s/ig_DcXhuSrkaks.jpg", insta:true, url:"https://www.instagram.com/p/DcXhuSrkaks/"},
+    {t:"Onam: file your GST return on time", series:"GST Onam reels", client:"Kerala State GST", cat:["direct"], img:"s/ig_DcTqjYdkckh.jpg", insta:true, url:"https://www.instagram.com/p/DcTqjYdkckh/"},
+    {t:"Milma Paneer, any recipe", series:"Milma Paneer & Yoghurt reels", client:"Milma", cat:["direct","write"], img:"s/ig_Dfl30M7D4Do.jpg", insta:true, url:"https://www.instagram.com/p/Dfl30M7D4Do/"},
+    {t:"Milma Yoghurt flavours", series:"Milma Paneer & Yoghurt reels", client:"Milma", cat:["direct","write"], img:"s/ig_Dfl4KmpgFal.jpg", insta:true, url:"https://www.instagram.com/p/Dfl4KmpgFal/"},
+    {t:"Yoghurt for busy days", series:"Milma Paneer & Yoghurt reels", client:"Milma", cat:["direct","write"], img:"s/ig_DflsEAbAmfu.jpg", insta:true, url:"https://www.instagram.com/p/DflsEAbAmfu/"},
+    {t:"Soft Milma Paneer", series:"Milma Paneer & Yoghurt reels", client:"Milma", cat:["direct","write"], img:"s/ig_DflruUal943.jpg", insta:true, url:"https://www.instagram.com/p/DflruUal943/"},
+    {t:"Yoghurt after the workout", series:"Milma Paneer & Yoghurt reels", client:"Milma", cat:["direct","write"], img:"s/ig_DfjDqwBDrlD.jpg", insta:true, url:"https://www.instagram.com/p/DfjDqwBDrlD/"},
+    {t:"Paneer chapati roll", series:"Milma Paneer & Yoghurt reels", client:"Milma", cat:["direct","write"], img:"s/ig_DfjErBzikwq.jpg", insta:true, url:"https://www.instagram.com/p/DfjErBzikwq/"},
+    {t:"Onam with Milma: Kaalan", series:"Milma Onam reels", client:"Milma", cat:["direct","write"], img:"s/ig_DcBSC-CDoKB.jpg", insta:true, url:"https://www.instagram.com/reel/DcBSC-CDoKB/"},
+    {t:"Onam with Milma: Payasam", series:"Milma Onam reels", client:"Milma", cat:["direct","write"], img:"s/ig_DcBQvmxgSCJ.jpg", insta:true, url:"https://www.instagram.com/reel/DcBQvmxgSCJ/"},
+    {t:"Onam with Milma: Koottukari", series:"Milma Onam reels", client:"Milma", cat:["direct","write"], img:"s/ig_DcApXSaDU1q.jpg", insta:true, url:"https://www.instagram.com/reel/DcApXSaDU1q/"},
+    {t:"Milma Curd, easy and tasty", series:"Milma Curd Vishu reels", client:"Milma", cat:["direct","write"], img:"s/ig_DXQsgzHk3AZ.jpg", insta:true, url:"https://www.instagram.com/reel/DXQsgzHk3AZ/"},
+    {t:"Ask for Milma Curd", series:"Milma Curd Vishu reels", client:"Milma", cat:["direct","write"], img:"s/ig_DXHHt3NiL5C.jpg", insta:true, url:"https://www.instagram.com/reel/DXHHt3NiL5C/"},
+    {t:"Vishu sadya with Milma Curd", series:"Milma Curd Vishu reels", client:"Milma", cat:["direct","write"], img:"s/ig_DXGkLKUCO4D.jpg", insta:true, url:"https://www.instagram.com/reel/DXGkLKUCO4D/"},
+    {t:"World Pharmacists Day", series:"60 Years of HLL", client:"HLL Lifecare", cat:["direct","write"], img:"s/ig_DO_O1CojO9p.jpg", insta:true, url:"https://www.instagram.com/reel/DO_O1CojO9p/"},
+  ];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const roleName = {direct:"Director", write:"Writer", cowrite:"Co-writer", assoc:"Associate director", concept:"Concept & script"};
+  const role = w => w.cat.map(c => roleName[c]).join(" & ");
+  const films = w => w.eps ? w.eps.length : 1;
+  const play = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg>';
+  const igIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg>';
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* hero wall of frames */
+  const pics = works.filter(w => w.img).map(w => w.img);
+  const cols = 5, per = Math.ceil(pics.length / cols);
+  $("wall").innerHTML = Array.from({length: cols}, (_, c) => {
+    const set = pics.slice(c * per, c * per + per);
+    const h = set.map(p => `<img src="../img/${esc(p)}" alt="" loading="${c < 3 ? "eager" : "lazy"}">`).join("");
+    return `<div class="col">${h}${h}</div>`;
+  }).join("");
+
+  /* numbers */
+  const total = works.reduce((a, w) => a + films(w), 0) + verticals.length;
+  const clientCount = new Set(works.concat(verticals).map(w => w.client)).size;
+  $("count").textContent = `${total} films, including ${verticals.length} shorts and reels, for ${clientCount} clients and producers.`;
+  const countUp = (el, to) => {
+    if (calm) { el.textContent = to; return; }
+    const t0 = performance.now(), d = 1400;
+    const tick = now => { const p = Math.min((now - t0) / d, 1); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  };
+  countUp($("sFilms"), total); countUp($("sClients"), clientCount);
+  $("bFilms").textContent = total; $("bClients").textContent = clientCount; $("bShorts").textContent = verticals.length;
+
+  /* viewfinder timecode and rotating role */
+  const tc = $("tc"), start = performance.now();
+  const pad = n => String(n).padStart(2, "0");
+  const runTc = () => { const f = Math.floor((performance.now() - start) / 40); tc.textContent = `${pad(Math.floor(f / 90000) % 24)}:${pad(Math.floor(f / 1500) % 60)}:${pad(Math.floor(f / 25) % 60)}:${pad(f % 25)}`; requestAnimationFrame(runTc); };
+  if (!calm) requestAnimationFrame(runTc);
+  const words = ["Writer", "Director", "Storyteller"]; let wi = 0;
+  if (!calm) setInterval(() => { wi = (wi + 1) % words.length; $("word").textContent = words[wi]; }, 2200);
+
+  /* nav background after the hero */
+  const nav = $("nav");
+  const onScroll = () => nav.classList.toggle("solid", scrollY > 60);
+  addEventListener("scroll", onScroll, {passive: true}); onScroll();
+
+  /* work grid */
+  const grid = $("grid");
+  grid.innerHTML = works.map(w => `
+    <article class="card rv" data-cat="${esc(w.cat.join(" "))}">
+      <a class="fr" href="${esc(w.url)}" target="_blank" rel="noopener" aria-label="Watch ${esc(w.t)}">
+        <img src="../img/${esc(w.img)}" alt="" loading="lazy"><span class="tag">${esc(w.type)}</span>
+        ${w.eps ? `<span class="eps-n">${w.eps.length} films</span>` : ""}<span class="pl">${play}</span>
+      </a>
+      <p class="role">${esc(role(w))}</p>
+      <h3><a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.t)}</a></h3>
+      <p class="ds">${esc(w.client)}. ${esc(w.d)}</p>
+      ${w.eps ? `<div class="eps">${w.eps.map(e => `<a href="${esc(e[1])}" target="_blank" rel="noopener">${esc(e[0])}</a>`).join("")}</div>` : ""}
+    </article>`).join("");
+  const cats = [["all","All"],["direct","Directed"],["write","Written"],["cowrite","Co-written"],["assoc","Associate director"],["concept","Concept"]]
+    .filter(([k]) => k === "all" || works.some(w => w.cat.includes(k)));
+  const tabs = $("tabs");
+  tabs.innerHTML = cats.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="false">${l}<sup>${k === "all" ? works.length : works.filter(w => w.cat.includes(k)).length}</sup></button>`).join("");
+  const STEP = 12; let cur = "all", shown = STEP;
+  const cards = [...grid.children], more = $("more");
+  const render = () => {
+    let n = 0;
+    cards.forEach(c => { const ok = cur === "all" || c.dataset.cat.split(" ").includes(cur); const show = ok && n < shown; if (ok) n++; c.hidden = !show; if (show) io.observe(c); });
+    more.hidden = n <= shown; $("empty").hidden = n > 0;
+    tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === cur));
+  };
+  tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { cur = b.dataset.k; shown = STEP; render(); } });
+  more.addEventListener("click", () => { shown += STEP; render(); });
+
+  /* shorts rail */
+  const rail = $("rail");
+  rail.innerHTML = verticals.map(v => `
+    <a class="phone" href="${esc(v.url)}" target="_blank" rel="noopener">
+      <div class="screen"><img src="../img/${esc(v.img)}" alt="${esc(v.t)}" loading="lazy"><span class="pl">${play}</span>${v.insta ? `<span class="badge">${igIcon}Reel</span>` : ""}</div>
+      <p class="role">${esc(role(v))}</p>
+      <h3>${esc(v.t)}</h3>
+      <p class="cl">${esc(v.series ? v.client + ", " + v.series : v.client)}</p>
+    </a>`).join("");
+  const prevB = $("vprev"), nextB = $("vnext");
+  const slide = dir => { const card = rail.querySelector(".phone"); if (card) rail.scrollBy({left: dir * (card.offsetWidth + 18) * 2, behavior: "smooth"}); };
+  const edges = () => { prevB.classList.toggle("off", rail.scrollLeft < 4); nextB.classList.toggle("off", rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 4); };
+  rail.addEventListener("scroll", edges, {passive: true}); new ResizeObserver(edges).observe(rail);
+  let drift = 0, raf = 0, last = 0;
+  const step = now => { if (!drift) { raf = 0; return; } const dt = last ? Math.min(now - last, 50) : 16; last = now; rail.scrollLeft += drift * dt / 16.7; raf = requestAnimationFrame(step); };
+  const startDrift = d => { if (calm || !matchMedia("(hover: hover)").matches) return; drift = d; last = 0; rail.style.scrollSnapType = "none"; if (!raf) raf = requestAnimationFrame(step); };
+  const stopDrift = () => { drift = 0; rail.style.scrollSnapType = ""; };
+  [[prevB, -1], [nextB, 1]].forEach(([b, d]) => { b.addEventListener("click", () => slide(d)); b.addEventListener("mouseenter", () => startDrift(d * 5)); b.addEventListener("mouseleave", stopDrift); });
+
+  /* clients */
+  const skip = new Set(["Independent", "Keralam 70"]);
+  const pretty = {"Social Justice Dept, Kerala":"Social Justice Department, Kerala"};
+  const tally = new Map();
+  works.concat(verticals).forEach(w => { if (!skip.has(w.client)) tally.set(w.client, (tally.get(w.client) || 0) + films(w)); });
+  const ranked = [...tally].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([c]) => pretty[c] || c);
+  $("names").innerHTML = ranked.map((n, i) => `<span${i < 6 ? ' class="lit"' : ""}>${esc(n)}</span>`).join("");
+  $("clientList").textContent = "Clients and collaborators: " + ranked.join(", ") + ".";
+
+  /* reveal on scroll */
+  var io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin: "0px 0px -8% 0px"});
+  document.querySelectorAll(".rv").forEach(el => io.observe(el));
+  render();
+  $("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
